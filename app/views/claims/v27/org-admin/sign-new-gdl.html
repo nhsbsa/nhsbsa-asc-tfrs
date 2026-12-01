@@ -47,37 +47,35 @@
     <div class="govuk-grid-column-two-thirds">
         <div class="govuk-warning-text">
             <span class="govuk-warning-text__icon" aria-hidden="true">!</span>
-            <strong class="govuk-warning-text__text">
                 <span class="govuk-visually-hidden">Warning</span>
-                <p><strong> By agreeing with and signing this declaration, I accept and agree to all the conditions specified above. I understand that, if I withhold information or provide false or misleading information, disciplinary action may be taken against me, and I may be liable to prosecution or civil proceedings.</strong></p>
-        </div>   
-        <form action="../new-declaration-confirmation" method="post" novalidate>
-        <div class="govuk-form-group {% if data.declarationSubmitError %} govuk-form-group--error {% endif %}"
-                id="declare-checkbox">
-                <fieldset class="govuk-fieldset" aria-describedby="{% if data.declarationSubmitError %} declare-error {% endif %}">
-                    {% if data.declarationSubmitError %}
-                    <p id="declare-error" class="govuk-error-message">
+                    <strong class="govuk-warning-text__text"> By agreeing with and signing this declaration, I accept and agree to all the conditions specified above. I understand that, if I withhold information or provide false or misleading information, disciplinary action may be taken against me, and I may be liable to prosecution or civil proceedings.
+                    </strong>
+        </div>
+                
+            <form action="../new-declaration-confirmation" method="post" novalidate>
+                <div class="govuk-form-group {% if data.declarationSubmitError %} govuk-form-group--error {% endif %}" id="declare-checkbox">
+                    <fieldset class="govuk-fieldset" aria-describedby="{% if data.declarationSubmitError %} declare-error {% endif %}">
+                        {% if data.declarationSubmitError %}
+                        <p id="declare-error" class="govuk-error-message">
                         <span class="govuk-visually-hidden">Error:</span> You must confirm you understand and accept before continuing.
-                    </p>
-                    {% endif %}
+                        </p>
+                        {% endif %}
                     <div class="govuk-checkboxes" data-module="govuk-checkboxes">
                         <div class="govuk-checkboxes__item">
-                            <input class="govuk-checkboxes__input" id="declaration" name="declaration" type="checkbox"
-                                value="declaration-confirmed">
-                            <label class="govuk-label govuk-checkboxes__label" for="declaration">
-                                I understand and accept.
+                            <input class="govuk-checkboxes__input" id="declaration" name="declaration" type="checkbox" value="declaration-confirmed">
+                            <label class="govuk-label govuk-checkboxes__label" for="declaration"> I understand and accept.
                             </label>
                         </div>
                     </div>
-                </fieldset>
-            </div>
+                    </fieldset>
+                </div>
             <div class="govuk-button-group">
                 <button type="submit" class="govuk-button" data-module="govuk-button">
                     Continue
                 </button>
                 <a class="govuk-link" href="../manage-claims-home?tabLocation=claims&declarationSubmitError">Sign later</a>
             </div>
-        </form>
+            </form>
     </div>
 </div>
 
