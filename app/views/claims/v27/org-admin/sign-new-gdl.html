@@ -29,9 +29,9 @@
         <div class="govuk-grid-column-two-thirds">
                 <h1 class="govuk-heading-l">Sign the new grant determination letters</h1>
 
-                <p class="govuk-body">Confirm you have read both grant determination letters for the financial years 2025 to 2026 and 2026 to 2027 in the <a href="https://www.gov.uk/government/publications/adult-social-care-learning-and-development-support-scheme/learning-and-development-support-scheme-for-the-adult-social-care-workforce-a-guide-for-employers" target="_blank">guide for employers (opens in new tab)</a>. These set out, on behalf of the Secretary of State for Health and Social Care, the conditions that you must meet for claims to be paid.</p>
+                <p class="govuk-body">Confirm you have read both grant determination letters for the financial years 2025 to 2026 and 2026 to 2027. These set out, on behalf of the Secretary of State for Health and Social Care, the conditions that you must meet for claims to be paid.</p>
 
-                <p class="govuk-body">Where you are submitting claims for the financial year 2025 to 2026, the grant determination letter for 2025 to 2026 will apply. Where you are submitting claims for the financial year 2026 to 2027, the grant determination letter for 2026 to 2027 will apply.</p>
+                <p class="govuk-body">Where you are submitting claims for the financial year 2025 to 2026, the <a href="https://www.gov.uk/government/publications/adult-social-care-learning-and-development-support-scheme-grant-determination-2025-to-2026/adult-social-care-learning-and-development-support-scheme-grant-determination-2025-to-2026" target="_blank">grant determination letter for 2025 to 2026 (opens in new tab)</a> will apply. Where you are submitting claims for the financial year 2026 to 2027, the <a href="https://www.gov.uk/government/publications/adult-social-care-learning-and-development-support-scheme-grant-determination-2026-to-2027/adult-social-care-learning-and-development-support-scheme-grant-determination-2026-to-2027" target="_blank">grant determination letter for 2026 to 2027 (opens in new tab)</a> will apply.</p>
 
                 <p class="govuk-body">You must accept the conditions in the new letters before continuing. Your organisation will not be able to submit claims that were paid for in these years until you have signed them.</p>
         </div>
@@ -39,14 +39,20 @@
         <div class="govuk-grid-column-two-thirds">
                 <h1 class="govuk-heading-l">Sign the new grant determination letter</h1>
 
-                <p class="govuk-body">Confirm you have read the new grant determination letter (GDL) for the year starting 1&nbsp;April&nbsp;2026 in the <a href="https://www.gov.uk/government/publications/adult-social-care-learning-and-development-support-scheme/learning-and-development-support-scheme-for-the-adult-social-care-workforce-a-guide-for-employers" target="_blank">guide for employers (opens in new tab)</a>. This sets out, on behalf of the Secretary of State for Health and Social Care, the conditions that you must meet for claims to be paid.</p>
+                <p class="govuk-body">Confirm you have read the new grant determination letter for the year starting 1&nbsp;April&nbsp;2026 in the <a href="https://www.gov.uk/government/publications/adult-social-care-learning-and-development-support-scheme/learning-and-development-support-scheme-for-the-adult-social-care-workforce-a-guide-for-employers" target="_blank">guide for employers (opens in new tab)</a>. This sets out, on behalf of the Secretary of State for Health and Social Care, the conditions that you must meet for claims to be paid.</p>
 
                 <p class="govuk-body">You must accept the conditions in the new letter before continuing. Your organisation will not be able to submit claims that were paid for in the year starting 1&nbsp;April&nbsp;2026 until you have signed it.</p>
         </div>
     {% endif %}
     <div class="govuk-grid-column-two-thirds">
+        <div class="govuk-warning-text">
+            <span class="govuk-warning-text__icon" aria-hidden="true">!</span>
+            <strong class="govuk-warning-text__text">
+                <span class="govuk-visually-hidden">Warning</span>
+                <p><strong> By agreeing with and signing this declaration, I accept and agree to all the conditions specified above. I understand that, if I withhold information or provide false or misleading information, disciplinary action may be taken against me, and I may be liable to prosecution or civil proceedings.</strong></p>
+        </div>   
         <form action="../new-declaration-confirmation" method="post" novalidate>
-            <div class="govuk-form-group {% if data.declarationSubmitError %} govuk-form-group--error {% endif %}"
+        <div class="govuk-form-group {% if data.declarationSubmitError %} govuk-form-group--error {% endif %}"
                 id="declare-checkbox">
                 <fieldset class="govuk-fieldset" aria-describedby="{% if data.declarationSubmitError %} declare-error {% endif %}">
                     {% if data.declarationSubmitError %}

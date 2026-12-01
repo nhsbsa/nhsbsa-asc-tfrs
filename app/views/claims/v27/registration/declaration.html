@@ -24,23 +24,23 @@
         </div>
         {% endif %}
         <span class="govuk-caption-l">Register a new organisation</span>
-        <h1 class="govuk-heading-l">Declaration</h1>
+        <h1 class="govuk-heading-l">Sign declaration</h1>
         <p class="govuk-body">Before you submit your application, you must confirm you have read the grant determination letters for each financial year you plan to claim for. These set out, on behalf of the Secretary of State for Health and Social Care, the conditions that you must meet for claims to be paid.</p>
-
-        <p class="govuk-body">Where you are submitting claims for the financial year 2025 to 2026, the <a href="https://www.gov.uk/government/publications/adult-social-care-learning-and-development-support-scheme-grant-determination-2025-to-2026/adult-social-care-learning-and-development-support-scheme-grant-determination-2025-to-2026" target="_blank">grant determination letter for 2025 to 2026 (opens in new tab)</a> will apply. Where you are submitting claims for the financial year 2026 to 2027, the <a href="https://www.gov.uk/government/publications/adult-social-care-learning-and-development-support-scheme-grant-determination-2026-to-2027/adult-social-care-learning-and-development-support-scheme-grant-determination-2026-to-2027" target="_blank">grant determination letter for 2026 to 2027 (opens in new tab)</a> will apply.</p>
+<p class="govuk-body">Where you are submitting claims for the financial year 2025 to 2026, the <a href="https://www.gov.uk/government/publications/adult-social-care-learning-and-development-support-scheme-grant-determination-2025-to-2026/adult-social-care-learning-and-development-support-scheme-grant-determination-2025-to-2026" target="_blank">grant determination letter for 2025 to 2026 (opens in new tab)</a> will apply. Where you are submitting claims for the financial year 2026 to 2027, the <a href="https://www.gov.uk/government/publications/adult-social-care-learning-and-development-support-scheme-grant-determination-2026-to-2027/adult-social-care-learning-and-development-support-scheme-grant-determination-2026-to-2027" target="_blank">grant determination letter for 2026 to 2027 (opens in new tab)</a> will apply.</p>
+        
 
         <div class="govuk-warning-text">
             <span class="govuk-warning-text__icon" aria-hidden="true">!</span>
             <div class="govuk-warning-text__text">
                 <span class="govuk-visually-hidden">Warning</span>
                 
-                <p class="govuk-body govuk-!-font-weight-bold">By submitting this application you confirm that:</p>
+                <p class="govuk-body govuk-!-font-weight-bold">By submitting this application I confirm that:</p>
                 <ul class="govuk-list govuk-list--bullet govuk-!-font-weight-bold">
-                <li>the information you have provided is correct</li>
-                <li>you accept the conditions in both grant determination letters</li>
+                <li>the information I have provided is correct</li>
+                <li>I accept the conditions in both grant determination letters</li>
                 </ul>
 
-                <p class="govuk-body govuk-!-font-weight-bold govuk-!-margin-top-4">You understand that the information you provide may be subject to:</p>
+                <p class="govuk-body govuk-!-font-weight-bold govuk-!-margin-top-4">I understand that the information I provide may be subject to:</p>
                 <ul class="govuk-list govuk-list--bullet govuk-!-font-weight-bold">
                 <li>verification checks</li>
                 <li>audit review</li>
@@ -48,8 +48,8 @@
                 </ul>
 
             </div>
+            <p class="govuk-body">By agreeing with and signing this declaration, I accept and agree to all the conditions specified above. I understand that, if I withhold information or provide false or misleading information, disciplinary action may be taken against me, and I may be liable to prosecution or civil proceedings.</p> 
         </div>
-
         <form action="../registation-declaration" method="post" novalidate>
             <div class="govuk-button-group {% if data.declarationSubmitError %} govuk-form-group--error {% endif %}"
                 id="declare-checkbox">
@@ -65,7 +65,7 @@
                             <input class="govuk-checkboxes__input" id="confirmation" name="confirmation" type="checkbox"
                                 value="confirmation">
                             <label class="govuk-label govuk-checkboxes__label" for="confirmation">
-                                I understand and accept.
+                                I accept and agree.
                             </label>
                         </div>
                     </div>

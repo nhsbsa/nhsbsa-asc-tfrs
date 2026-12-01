@@ -44,7 +44,7 @@
                     <legend class="govuk-fieldset__legend govuk-fieldset__legend--l">
                         <span class="govuk-caption-l">Claim reference number: {{ claim.claimID }}</span>
                         <h1 class="govuk-fieldset__heading">
-                            When did{% if ((submission.sharedCompletionDate and claim.status =="not-yet-submitted") or data.sharedDate == "yes") %} the learners{% else %} {{learnerInfo.givenName}} {{learnerInfo.familyName}}{% endif %} complete the course or qualification?
+                            Add date{% if ((submission.sharedCompletionDate and claim.status =="not-yet-submitted") or data.sharedDate == "yes") %} learners{% else %} {{learnerInfo.givenName}} {{learnerInfo.familyName}}{% endif %} completed course or qualification
                         </h1>
                     </legend>
                     <div id="completion-date-hint" class="govuk-hint">

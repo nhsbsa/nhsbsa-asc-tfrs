@@ -26,7 +26,7 @@
         </div>
         {% endif %}
         <span class="govuk-caption-l">Claim reference number: {{ claim.claimID }}</span>
-        <h1 class="govuk-heading-l">Declaration</h1>
+        <h1 class="govuk-heading-l">Sign declaration</h1>
     </div>
     <div class="govuk-grid-column-two-thirds">
         <div class="govuk-warning-text">
@@ -42,9 +42,9 @@
                     <li><strong>audit review</strong></li>
                     <li><strong>counter fraud checks</strong></li>
                 </ul>
-
             </strong>
         </div>
+         <p class="govuk-body">By agreeing with and signing this declaration, I accept and agree to all the conditions specified above. I understand that, if I withhold information or provide false or misleading information, disciplinary action may be taken against me, and I may be liable to prosecution or civil proceedings.</p> 
     </div>
     <div class="govuk-grid-column-two-thirds">
         <form action="../submit-claim" method="post" novalidate>
@@ -62,7 +62,7 @@
                             <input class="govuk-checkboxes__input" id="confirmation" name="confirmation" type="checkbox"
                                 value="confirmation">
                             <label class="govuk-label govuk-checkboxes__label" for="confirmation">
-                                I understand and accept.
+                                I accept and agree.
                             </label>
                         </div>
                     </div>
