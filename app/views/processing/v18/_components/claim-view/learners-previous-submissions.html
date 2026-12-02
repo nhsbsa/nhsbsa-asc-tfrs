@@ -18,7 +18,7 @@
             <h2 class="govuk-heading-l" id="training">Learners ({{sortedLearnerSlots.length}})</h2>
             <p class="govuk-body">This table shows all {% if data.view == "60" %}60 part{% elif data.view == "40" %}40 part{% endif %} history with any learner edits <mark class="hods-highlight"><strong>highlighted</strong></mark>.</p>
 
-            <form action="/applySubmissionsFilterProcessorv18" method="post" novalidate>
+            <form action="../applySubmissionsFilterProcessor" method="post" novalidate>
                 <div class="govuk-form-group">
                     <label class="govuk-label" for="filter">
                     </label>
@@ -298,7 +298,7 @@
                             <td class="govuk-table__cell">
                                 <strong class="govuk-tag govuk-tag--yellow">Needs action</strong> </br>
                                 <a class="govuk-link"
-                                    href="/showProcessorLearnerNote?count={{ count }}&submittedDate={{ submittedDate }}&slotID={{ slot.slotID }}&learnerID={{submission.learnerID}}">
+                                    href="../showProcessorLearnerNote?count={{ count }}&submittedDate={{ submittedDate }}&slotID={{ slot.slotID }}&learnerID={{submission.learnerID}}">
                                     &#8230; see note
                                 </a>
                             </td>
@@ -317,7 +317,7 @@
                             <td class="govuk-table__cell">
                                 <strong class="govuk-tag govuk-tag--red">Rejected</strong> </br>
                                 <a class="govuk-link"
-                                    href="/showProcessorLearnerNote?count={{ count }}&submittedDate={{ submittedDate }}&slotID={{ slot.slotID }}&learnerID={{submission.learnerID}}">
+                                    href="../showProcessorLearnerNote?count={{ count }}&submittedDate={{ submittedDate }}&slotID={{ slot.slotID }}&learnerID={{submission.learnerID}}">
                                     &#8230; see note
                                 </a>
                             </td>

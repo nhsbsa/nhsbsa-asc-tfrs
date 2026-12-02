@@ -631,7 +631,6 @@ addFilter('formatCountToText', function (count) {
     if (count == 4) { return "Fourth"} 
 })
 addFilter('returntrainingType', function (code) {
-   const dataPath = 'app/views/processing/v18/_data/'
     const trainingCourses = loadJSONFromFile('training.json', dataPath)
     for (const group of trainingCourses) {
         const course = group.courses.find(course=>course.code ==code);

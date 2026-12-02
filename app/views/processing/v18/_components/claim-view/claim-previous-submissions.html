@@ -16,7 +16,7 @@
 
         <p class="govuk-body">This table shows all {% if data.view == "60" %}60 part{% elif data.view == "40" %}40 part{% endif %} history with any edits <mark class="hods-highlight"><strong>highlighted</strong></mark>.</p>
 
-    <form action="/applySubmissionsFilterProcessorv18" method="post" novalidate>
+    <form action="../applySubmissionsFilterProcessor" method="post" novalidate>
         <div class="govuk-form-group">
             <label class="govuk-label" for="sort">
             </label>
@@ -200,7 +200,7 @@
                                 {% for submission in sortedSubmissions %}
                                 {% if (submission.evidenceOfPaymentReview.outcome == "queried") and submission.submittedDate != null %}
                                     <td class="govuk-table__cell">
-                                        <strong class="govuk-tag govuk-tag--yellow">Needs action</strong> </br> <a class="govuk-link" href="/showClaimPaymentNote?count={{count}}&submittedDate={{submission.submittedDate}}">&#8230; see note</a></br>
+                                        <strong class="govuk-tag govuk-tag--yellow">Needs action</strong> </br> <a class="govuk-link" href="../showClaimPaymentNote?count={{count}}&submittedDate={{submission.submittedDate}}">&#8230; see note</a></br>
                                     </td>
                                 {% elif (submission.evidenceOfPaymentReview.outcome == "pass")%}
                                     <td class="govuk-table__cell">
@@ -208,7 +208,7 @@
                                     </td>
                                 {% elif (submission.evidenceOfPaymentReview.outcome == "fail") %}
                                     <td class="govuk-table__cell">
-                                        <strong class="govuk-tag govuk-tag--red">Rejected</strong> </br> <a class="govuk-link" href="/showClaimPaymentNote?count={{count}}&submittedDate={{submission.submittedDate}}">&#8230; see note</a></br>
+                                        <strong class="govuk-tag govuk-tag--red">Rejected</strong> </br> <a class="govuk-link" href="../showClaimPaymentNote?count={{count}}&submittedDate={{submission.submittedDate}}">&#8230; see note</a></br>
                                     </td>
                                 {% else %}
                                     <td class="govuk-table__cell">---</td>
@@ -390,7 +390,7 @@
                                     {% for submission in sortedSubmissions %}
                                         {% if (submission.learners[0].evidenceOfCompletionReview.outcome == "queried") and submission.submittedDate != null %}
                                             <td class="govuk-table__cell">
-                                                <strong class="govuk-tag govuk-tag--yellow">Needs action</strong> </br> <a class="govuk-link" href="/showClaimPaymentNote?type=completion&count={{count}}&submittedDate={{submission.submittedDate}}&slotID={{ submission.learners[0].slotID }}&learnerID={{submission.learners[0].learnerID}}">&#8230; see note</a></br>
+                                                <strong class="govuk-tag govuk-tag--yellow">Needs action</strong> </br> <a class="govuk-link" href="../showClaimPaymentNote?type=completion&count={{count}}&submittedDate={{submission.submittedDate}}&slotID={{ submission.learners[0].slotID }}&learnerID={{submission.learners[0].learnerID}}">&#8230; see note</a></br>
                                             </td>
                                         {% elif (submission.learners[0].evidenceOfCompletionReview.outcome == "pass")%}
                                             <td class="govuk-table__cell">
@@ -398,7 +398,7 @@
                                             </td>
                                         {% elif (submission.learners[0].evidenceOfCompletionReview.outcome == "fail")%}
                                             <td class="govuk-table__cell">
-                                                <strong class="govuk-tag govuk-tag--red">Rejected</strong> </br> <a class="govuk-link" href="/showClaimPaymentNote?type=completion&count={{count}}&submittedDate={{submission.submittedDate}}&slotID={{ submission.learners[0].slotID }}&learnerID={{submission.learners[0].learnerID}}">&#8230; see note</a></br>
+                                                <strong class="govuk-tag govuk-tag--red">Rejected</strong> </br> <a class="govuk-link" href="../showClaimPaymentNote?type=completion&count={{count}}&submittedDate={{submission.submittedDate}}&slotID={{ submission.learners[0].slotID }}&learnerID={{submission.learners[0].learnerID}}">&#8230; see note</a></br>
                                             </td>
                                         {% else %}
                                             <td class="govuk-table__cell">---</td>

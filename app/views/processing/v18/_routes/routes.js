@@ -6,7 +6,6 @@ const { loadData, generateNoteID, checkNote, checkRefFormat, signatoryCheck, fin
 const { generateClaim } = require('../_helpers/generate-claims.js');
 
 router.use('/processing/v18/backstop', require('../_backstop/backstop-routes.js'));
-router.use('/processing/v18/backstop', require('../_backstop/backstop-routes.js'));
 
 // v18 Prototype routes
 
@@ -1085,7 +1084,7 @@ router.get('/showClaimPaymentNote', function (req, res) {
   var claimID = req.session.data.id
   for (const c of req.session.data.claims ) {
     if (claimID.replace(/[-\s]+/g, '') == c.claimID.replace(/[-\s]+/g, '') && (c.workplaceID == req.session.data.orgID)) {
-      res.redirect('processing/v18/organisation/org-view-main?subCount=' + subCount + '&orgTab=singleClaim' + '&id=' + claimID)
+      res.redirect('organisation/org-view-main?subCount=' + subCount + '&orgTab=singleClaim' + '&id=' + claimID)
     }
   }
 });
@@ -1098,7 +1097,7 @@ router.get('/hideClaimPaymentNote', function (req, res) {
   var claimID = req.session.data.id
   for (const c of req.session.data.claims) {
     if (claimID.replace(/[-\s]+/g, '') == c.claimID.replace(/[-\s]+/g, '') && (c.workplaceID == req.session.data.orgID)) {
-      res.redirect('processing/v18/organisation/org-view-main?orgTab=singleClaim' + '&id=' + claimID)
+      res.redirect('organisation/org-view-main?orgTab=singleClaim' + '&id=' + claimID)
     }
   }
 });
@@ -1109,7 +1108,7 @@ router.get('/showProcessorLearnerNote', function (req, res) {
   var claimID = req.session.data.id
   for (const c of req.session.data.claims ) {
     if (claimID.replace(/[-\s]+/g, '') == c.claimID.replace(/[-\s]+/g, '') && (c.workplaceID == req.session.data.orgID)) {
-      res.redirect('processing/v18/organisation/org-view-main?subCount=' + subCount + '&orgTab=singleClaim' + '&id=' + claimID)
+      res.redirect('organisation/org-view-main?subCount=' + subCount + '&orgTab=singleClaim' + '&id=' + claimID)
     }
   }
 });
@@ -1126,13 +1125,13 @@ router.get('/hideProcessorLearnerNote', function (req, res) {
     }
   }
   req.session.data.claimScreen = "learnerPreviousSubmissions"
-  res.redirect('processing/v18/organisation/org-view-main?orgTab=singleClaim' + '&id=' + claimID)
+  res.redirect('organisation/org-view-main?orgTab=singleClaim' + '&id=' + claimID)
 });
 
-router.get('/applySubmissionsFilterProcessorv18', function (req, res) {
+router.get('/applySubmissionsFilterProcessor', function (req, res) {
   var claimID = req.session.data.id
   var filter = req.session.data.filter
-  res.redirect('processing/v18/organisation/org-view-main?orgTab=singleClaim' + '&id=' + claimID + "&filter=" + filter)
+  res.redirect('organisation/org-view-main?orgTab=singleClaim' + '&id=' + claimID + "&filter=" + filter)
 })
 
 router.post('/verification-handler', function (req, res) {
@@ -1150,17 +1149,17 @@ router.post('/verification-handler', function (req, res) {
 
 
   if (verificationResponse == null || verificationResponse == "") {
-    res.redirect('/processing/v15/verify-bank-details/accessPay-result?bankDetailsVerificationIncomplete=true')
+    res.redirect('verify-bank-details/accessPay-result?bankDetailsVerificationIncomplete=true')
   } else if (verificationResponse == "partialMatch" && partialMatchNote == "") {
-    res.redirect('/processing/v15/verify-bank-details/accessPay-result?partialMatchNoteIncomplete=true')
+    res.redirect('verify-bank-details/accessPay-result?partialMatchNoteIncomplete=true')
   } else if (verificationResponse == "noMatch" && noMatchNote == "") {
-    res.redirect('/processing/v15/verify-bank-details/accessPay-result?noMatchNoteIncomplete=true')
+    res.redirect('verify-bank-details/accessPay-result?noMatchNoteIncomplete=true')
   } else if (verificationResponse == "partialMatch" && partialMatchNote.length > 1500) {
-    res.redirect('/processing/v15/verify-bank-details/accessPay-result?partialMatchNoteTooLong=true')
+    res.redirect('verify-bank-details/accessPay-result?partialMatchNoteTooLong=true')
   } else if (verificationResponse == "noMatch" && noMatchNote.length > 1500) {
-    res.redirect('/processing/v15/verify-bank-details/accessPay-result?noMatchNoteTooLong=true')
+    res.redirect('verify-bank-details/accessPay-result?noMatchNoteTooLong=true')
   } else {
-    res.redirect('/processing/v15/verify-bank-details/outcome-bank-details')
+    res.redirect('verify-bank-details/outcome-bank-details')
   }
 
   
@@ -1184,19 +1183,19 @@ router.post('/confirm-details-outcome', function (req, res) {
     org.bankDetails.accessPayResult = verificationResponse
     org.bankDetails.accessPayEvidence = "full-match.png"
     org.bankDetails.verificationNote = null
-    res.redirect('/processing/v18/organisation/org-view-main?orgTab=bank-details&bankDetailsVerified=true')
+    res.redirect('organisation/org-view-main?orgTab=bank-details&bankDetailsVerified=true')
   } else if (verificationResponse == "partialMatch") {
     org.bankDetails.verificationStatus = "verified"
     org.bankDetails.accessPayResult = verificationResponse
     org.bankDetails.accessPayEvidence = "partial-match.png"
     org.bankDetails.verificationNote = req.session.data.detailsPartialMatchNote 
-    res.redirect('/processing/v18/organisation/org-view-main?orgTab=bank-details&bankDetailsVerified=true')
+    res.redirect('organisation/org-view-main?orgTab=bank-details&bankDetailsVerified=true')
   } else if (verificationResponse == "noMatch") {
     org.bankDetails.verificationStatus = "rejected"
     org.bankDetails.accessPayResult = verificationResponse
     org.bankDetails.accessPayEvidence = "no-match.png"
     org.bankDetails.verificationNote = req.session.data.detailsNoMatchNote 
-    res.redirect('/processing/v18/organisation/org-view-main?orgTab=bank-details&bankDetailsRejected=true')
+    res.redirect('organisation/org-view-main?orgTab=bank-details&bankDetailsRejected=true')
   }
 
   
