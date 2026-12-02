@@ -10,7 +10,7 @@
     </div>
     <nav class="moj-side-navigation nav-scrollable" aria-label="Side navigation" id="moj-side-navigation">
         {% if ((claim.claimType != "40" or (claim.claimType == "40" and claim.isPaymentPlan)) and not (submission.trainingCode | isInternalOMMT)) %}
-            <h4 class="moj-side-navigation__title">Payment evidence</h4>
+            <h2 class="moj-side-navigation__title">Payment evidence</h2>
             <ul class="govuk-task-list">
                 <li class="govuk-task-list__item govuk-task-list__item--with-link side-nav-item {% if (data.claimStep == "payment") %}side-nav-item-active{% endif %}" id="tracker-payment ">
                     <div class="govuk-task-list__name-and-hint">
@@ -34,7 +34,7 @@
             </ul>
         {% endif %}
         {% if claim.claimType != "60" %}
-            <h4 class="moj-side-navigation__title">Completion evidence</h4>
+            <h2 class="moj-side-navigation__title">Completion evidence</h2>
             <ul class="govuk-task-list">
                 {% for learner in sortedLearners %}
                     {% set learnerInfo = learner.learnerID | findLearner %}
