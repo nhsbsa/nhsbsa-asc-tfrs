@@ -1,4 +1,8 @@
 {
+  "engines": {
+    "node": "22.x",
+    "npm": "10.x"
+  },
   "scripts": {
     "dev": "govuk-prototype-kit dev",
     "serve": "govuk-prototype-kit serve",
@@ -10,11 +14,15 @@
     "@govuk-prototype-kit/common-templates": "2.0.1",
     "@govuk-prototype-kit/step-by-step": "2.2.4",
     "@ministryofjustice/frontend": "^7.1.1",
-    "@x-govuk/govuk-prototype-filters": "1.5.0",
+    "@x-govuk/govuk-prototype-filters": "2.2.1",
     "fs": "^0.0.1-security",
     "govuk-frontend": "^5.10.2",
     "govuk-prototype-kit": "14.0.4",
+<<<<<<< HEAD
     "jquery": "4.0.0"
+=======
+    "jquery": "4.1.0"
+>>>>>>> main
   },
   "devDependencies": {
     "backstopjs": "^6.3.6"
