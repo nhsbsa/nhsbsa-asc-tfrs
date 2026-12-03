@@ -11,7 +11,7 @@
     {% include "../claim-sections/evidence-of-completion-card.html" %}
 
     <div class="govuk-form-group {% if data.completionResponseIncomplete %}govuk-form-group--error {% endif %}" id="completion-review">
-        <fieldset class="govuk-fieldset">
+        <fieldset class="govuk-fieldset" {% if data.completionResponseIncomplete %}aria-describedby="completion-review-error"{% endif %}>
             <legend class="govuk-fieldset__legend govuk-fieldset__legend--s">
                 Does the completion evidence for {{learner.givenName}} {{learner.familyName}} meet the required criteria?
             </legend>
