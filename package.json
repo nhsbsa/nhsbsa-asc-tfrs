@@ -18,11 +18,7 @@
     "fs": "^0.0.1-security",
     "govuk-frontend": "^5.10.2",
     "govuk-prototype-kit": "14.0.4",
-<<<<<<< HEAD
-    "jquery": "4.0.0"
-=======
     "jquery": "4.1.0"
->>>>>>> main
   },
   "devDependencies": {
     "backstopjs": "^6.3.6"
