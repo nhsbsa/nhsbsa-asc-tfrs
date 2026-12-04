@@ -170,14 +170,14 @@
 </dl>
 
 <div style="display: flex; justify-content: space-between; align-items: center;">
-    <h3 class="govuk-heading-m" id="learner">
+    <h2 class="govuk-heading-m" id="learner">
     Learner{%if submission.learners.length > 1%}s{%endif%}
     {% if data.claimScreen == "inProgress" %}
         {% if ((claim.claimType == "100" or claim.claimType == "60") and claim | checkIfChanged("learners")) or ( claim.claimType == "40" and claim.isPaymentPlan == true and claim | checkIfChanged("learners"))%}
             <strong class="govuk-tag">Edited</strong>
         {% endif %}
     {% endif %}
-    </h3>
+    </h2>
     {% if data.claimScreen == "inProgress" %}
         {% if ((claim.claimType == "100" or claim.claimType == "60") and claim | checkIfChanged("learners")) or ( claim.claimType == "40" and claim.isPaymentPlan == true and claim | checkIfChanged("learners"))%}
             <a class="govuk-link" style="font-size: 19px; padding-bottom: 20px;"href="../view-previous-submissions-handler?navigateTo=learners">View edits</a>

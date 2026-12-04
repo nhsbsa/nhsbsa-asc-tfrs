@@ -7,7 +7,7 @@
 
 <form action="../claim-completion-handler" method="post" novalidate>
     <span class="govuk-caption-m">Review completion</span>
-    <h3 class="govuk-heading-m">Learner {{data.learnerCount}} of {{submission.learners | length}}</h3>
+    <h2 class="govuk-heading-m">Learner {{data.learnerCount}} of {{submission.learners | length}}</h2>
     {% include "../claim-sections/evidence-of-completion-card.html" %}
 
     <div class="govuk-form-group {% if data.completionResponseIncomplete %}govuk-form-group--error {% endif %}" id="completion-review">

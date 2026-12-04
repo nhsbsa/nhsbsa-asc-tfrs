@@ -70,9 +70,7 @@ Add a note — {{data.processingServiceName}}
             id: "note-content",
             maxlength: 1500,
             label: {
-                text: "Type your note",
-                classes: "govuk-label--m",
-                isPageHeading: false
+               html: '<h2 class="govuk-fieldset__heading">Type your note</h2>'
             },
             value: data['noteContent'],
             errorMessage: noteContentErrorMessage
@@ -99,19 +97,18 @@ Add a note — {{data.processingServiceName}}
                 ] %}
             {% endif %}
 
-            {{ govukCheckboxes({
-            name: "noteCategories",
-            fieldset: {
-                legend: {
-                text: "What is your note about?",
-                isPageHeading: true,
-                classes: "govuk-fieldset__legend--m"
-                }
-            },
-            values: data['noteCategories'],
-            errorMessage: noteCategoriesErrorMessage,
-            items: categoryItems
-            }) }}
+        {{ govukCheckboxes({
+        name: "noteCategories",
+        fieldset: {
+        legend: {
+        html: '<h2 class="govuk-fieldset__heading">What is your note about?</h2>',
+        classes: "govuk-fieldset__legend--m"
+    }
+    },
+    values: data['noteCategories'],
+    errorMessage: noteCategoriesErrorMessage,
+    items: categoryItems
+    }) }}
 
 
             <div class="govuk-button-group">
