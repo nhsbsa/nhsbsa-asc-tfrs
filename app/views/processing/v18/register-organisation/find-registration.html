@@ -28,12 +28,10 @@
         </div>
         {% endif %}
         <form action="../check-registration-ref" method="post" class="form">
-            <div
-                class="govuk-form-group {% if data.submitError == 'invalid' or data.submitError == 'missing' %}govuk-form-group--error{% endif %}">
-                <fieldset class="govuk-fieldset" role="group" aria-describedby="reference-id-hint">
-                    <legend class="govuk-fieldset__legend govuk-fieldset__legend--l">
-                        <span class="govuk-caption-l">Register an organisation</span>
-                        <h1 class="govuk-fieldset__heading" for="orgID">
+            <div class="govuk-form-group {% if data.submitError == 'invalid' or data.submitError == 'missing' %}govuk-form-group--error{% endif %}">
+                    <span class="govuk-caption-l">Register an organisation</span>
+                    <h1 class="govuk-label-wrapper">
+                        <label class="govuk-label govuk-label--l" for="referenceID">
                             Enter the registration reference 
                         </h1>
                     </legend>

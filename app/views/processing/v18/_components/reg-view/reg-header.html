@@ -9,18 +9,16 @@
     <p class="govuk-body">Received on {{ reg.requestSubmitted | govukDateTime }}</p>
 {% endif %}
 {% if reg.status == "processed"%}
-    {% if reg.decision.outcome != "notonboard" %}
         {% if reg.decision.outcome == "onboard" %}
             <p class="govuk-body"><strong class="govuk-tag govuk-tag--green">Registered</strong> on {{ reg.decision.decisionDate | govukDateTime }} by test.user@nhsbsa.co.uk</p>
-        {% else %}
+        {% elif reg.decision.outcome == "onboardrisk" %}
             <p class="govuk-body"><strong class="govuk-tag govuk-tag--orange">Registered at risk</strong> on {{ reg.decision.decisionDate | govukDateTime }} by test.user@nhsbsa.co.uk</p>
+        {% elif reg.decision.outcome == "notOnboard" %}
+            <p class="govuk-body"><strong class="govuk-tag govuk-tag--red">Rejected</strong> on {{ reg.decision.decisionDate | govukDateTime }} by test.user@nhsbsa.co.uk</p>
         {% endif %}
         <p class="govuk-body">Received on {{ reg.requestSubmitted | govukDateTime }}</p>
         <a type="submit" class="govuk-button govuk-button--secondary" data-module="govuk-button" href="../organisation/org-view-main?orgID={{reg.ascwds.workplaceId}}&orgTab=org-details">
             View organisation
         </a>
-    {% else %}
-        <p class="govuk-body"><strong class="govuk-tag govuk-tag--red">Rejected</strong> on {{ reg.decision.decisionDate | govukDateTime }} by test.user@nhsbsa.co.uk</p>
         <p class="govuk-body">Received on {{ reg.requestSubmitted | govukDateTime }}</p>
-    {% endif %}
 {% endif %}
