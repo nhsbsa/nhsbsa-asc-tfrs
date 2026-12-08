@@ -2898,6 +2898,18 @@
         "description": null,
         "link": null,
         "fundingModel": "split"
+      },
+      {
+        "type": "Level 5 Diploma",
+        "code": "95/21",
+        "reimbursementAmount": 150,
+        "title": "Leading and Managing an Adult Care Service",
+        "totalLearningTime": "15 hours",
+        "awardingOrganisation": "NCFE",
+        "category": "Train the Trainer",
+        "description": null,
+        "link": null,
+        "fundingModel": "full"
       }
     ]
   }

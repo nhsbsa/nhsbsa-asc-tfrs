@@ -18280,26 +18280,26 @@
     "createdBy": "elias.thornton@evergreencare.com",
     "status": "inProgress",
     "isPaymentPlan": null,
-    "createdDate": "2025-09-17T15:03:20.658Z",
+    "createdDate": "2026-09-17T15:03:20.658Z",
     "submissions": [
       {
         "submitter": "lena.caldwell@evergreencare.com",
-        "submittedDate": "2026-01-06T11:41:13.677Z",
+        "submittedDate": "2026-04-04T14:24:46.583Z",
         "processedBy": null,
         "processedDate": null,
         "trainingCode": "USMS",
-        "startDate": "2025-11-28T21:04:02.412Z",
-        "costDate": "2025-09-08T02:53:18.788Z",
+        "startDate": "2026-02-28T21:04:02.412Z",
+        "costDate": "2026-05-08T02:53:18.788Z",
         "evidenceOfPayment": [
           "invoice-313.pdf",
           "bank-statement-313.pdf",
           "receipt-313.pdf"
         ],
         "evidenceOfPaymentReview": {
-          "outcome": "queried",
-          "note": "The payment date on the evidence did not match the payment date on the claim details.",
+          "outcome": "pass",
+          "note": "",
           "paymentPlan": null,
-          "costPerLearner": null
+          "costPerLearner": 150
         },
         "sharedCompletionDate": false,
         "learners": [
@@ -18307,7 +18307,7 @@
             "slotID": 1,
             "learnerID": "SE 52 1F 13 K",
             "learnerChanged": null,
-            "completionDate": "2025-12-20T09:19:54.602Z",
+            "completionDate": "2026-11-18T09:19:54.602Z",
             "evidenceOfCompletion": "certificate-212.pdf",
             "evidenceOfCompletionReview": {
               "outcome": "pass",
@@ -18318,10 +18318,10 @@
             "slotID": 2,
             "learnerID": "FI 50 5F 30 D",
             "learnerChanged": null,
-            "completionDate": "2025-12-28T09:19:54.602Z",
+            "completionDate": "2026-11-18T09:19:54.602Z",
             "evidenceOfCompletion": "certificate-212.pdf",
             "evidenceOfCompletionReview": {
-              "outcome": null,
+              "outcome": "pass",
               "note": null
             }
           },
@@ -18329,8 +18329,8 @@
             "slotID": 3,
             "learnerID": "UH 04 6F 47 V",
             "learnerChanged": null,
-            "completionDate": "2025-12-27T09:19:54.602Z",
-            "evidenceOfCompletion": "certificate-212.pdf",
+            "completionDate": "2026-11-18T09:19:54.602Z",
+            "evidenceOfCompletion": "Lisette-Wehner-completion-certificate.pdf",
             "evidenceOfCompletionReview": {
               "outcome": null,
               "note": null
@@ -18340,10 +18340,10 @@
             "slotID": 4,
             "learnerID": "AL 82 2F 62 C",
             "learnerChanged": null,
-            "completionDate": "2025-12-30T09:19:54.602Z",
+            "completionDate": "2026-11-18T09:19:54.602Z",
             "evidenceOfCompletion": "certificate-212.pdf",
             "evidenceOfCompletionReview": {
-              "outcome": null,
+              "outcome": "pass",
               "note": null
             }
           },
@@ -18351,8 +18351,8 @@
             "slotID": 5,
             "learnerID": "HB 78 2F 15 O",
             "learnerChanged": null,
-            "completionDate": "2025-12-21T09:19:54.602Z",
-            "evidenceOfCompletion": "certificate-212.pdf",
+            "completionDate": "2026-11-18T09:19:54.602Z",
+            "evidenceOfCompletion": "Malinda-Mayer-completion-certificate.pdf",
             "evidenceOfCompletionReview": {
               "outcome": null,
               "note": null
@@ -18362,7 +18362,7 @@
             "slotID": 6,
             "learnerID": "GR 46 4F 92 C",
             "learnerChanged": null,
-            "completionDate": "2025-12-21T09:19:54.602Z",
+            "completionDate": "2026-11-17T09:19:54.602Z",
             "evidenceOfCompletion": "certificate-212.pdf",
             "evidenceOfCompletionReview": {
               "outcome": "pass",
@@ -18373,10 +18373,10 @@
             "slotID": 7,
             "learnerID": "AD 73 4F 97 L",
             "learnerChanged": null,
-            "completionDate": "2025-12-22T09:19:54.602Z",
+            "completionDate": "2026-11-18T09:19:54.602Z",
             "evidenceOfCompletion": "certificate-212.pdf",
             "evidenceOfCompletionReview": {
-              "outcome": null,
+              "outcome": "pass",
               "note": null
             }
           },
@@ -18384,10 +18384,10 @@
             "slotID": 8,
             "learnerID": "WA 92 8F 35 V",
             "learnerChanged": null,
-            "completionDate": "2025-12-25T09:19:54.602Z",
+            "completionDate": "2026-11-18T09:19:54.602Z",
             "evidenceOfCompletion": "certificate-212.pdf",
             "evidenceOfCompletionReview": {
-              "outcome": null,
+              "outcome": "pass",
               "note": null
             }
           },
@@ -18395,10 +18395,10 @@
             "slotID": 9,
             "learnerID": "LL 36 2F 22 A",
             "learnerChanged": null,
-            "completionDate": "2025-12-25T09:19:54.602Z",
+            "completionDate": "2026-11-18T09:19:54.602Z",
             "evidenceOfCompletion": "certificate-212.pdf",
             "evidenceOfCompletionReview": {
-              "outcome": null,
+              "outcome": "pass",
               "note": null
             }
           },
@@ -18406,10 +18406,10 @@
             "slotID": 10,
             "learnerID": "ZX 51 96 87 D",
             "learnerChanged": null,
-            "completionDate": "2025-12-28T09:19:54.602Z",
+            "completionDate": "2026-11-18T09:19:54.602Z",
             "evidenceOfCompletion": "certificate-212.pdf",
             "evidenceOfCompletionReview": {
-              "outcome": null,
+              "outcome": "pass",
               "note": null
             }
           },
@@ -18417,8 +18417,8 @@
             "slotID": 11,
             "learnerID": "UP 28 8F 89 E",
             "learnerChanged": null,
-            "completionDate": "2025-12-30T09:19:54.602Z",
-            "evidenceOfCompletion": "certificate-212.pdf",
+            "completionDate": "2026-11-18T09:19:54.602Z",
+            "evidenceOfCompletion": "Stevie-Schmeler-completion-certificate.pdf",
             "evidenceOfCompletionReview": {
               "outcome": null,
               "note": null
@@ -18428,10 +18428,10 @@
             "slotID": 12,
             "learnerID": "QX 32 6F 41 Q",
             "learnerChanged": null,
-            "completionDate": "2025-12-23T09:19:54.602Z",
+            "completionDate": "2026-11-18T09:19:54.602Z",
             "evidenceOfCompletion": "certificate-212.pdf",
             "evidenceOfCompletionReview": {
-              "outcome": null,
+              "outcome": "pass",
               "note": null
             }
           },
@@ -18439,8 +18439,8 @@
             "slotID": 13,
             "learnerID": "EB 06 4F 17 Y",
             "learnerChanged": null,
-            "completionDate": "2025-12-25T09:19:54.602Z",
-            "evidenceOfCompletion": "certificate-212.pdf",
+            "completionDate": "2026-11-18T09:19:54.602Z",
+            "evidenceOfCompletion": "Mateo-OConner-completion-certificate.pdf",
             "evidenceOfCompletionReview": {
               "outcome": null,
               "note": null
@@ -18450,8 +18450,8 @@
             "slotID": 14,
             "learnerID": "AJ 54 4F 01 I",
             "learnerChanged": null,
-            "completionDate": "2025-12-28T09:19:54.602Z",
-            "evidenceOfCompletion": "certificate-212.pdf",
+            "completionDate": "2026-11-18T09:19:54.602Z",
+            "evidenceOfCompletion": "Willie-Walker-completion-certificate.pdf",
             "evidenceOfCompletionReview": {
               "outcome": null,
               "note": null
@@ -18461,10 +18461,10 @@
             "slotID": 15,
             "learnerID": "KX 89 9F 87 K",
             "learnerChanged": null,
-            "completionDate": "2025-12-28T09:19:54.602Z",
+            "completionDate": "2026-11-18T09:19:54.602Z",
             "evidenceOfCompletion": "certificate-212.pdf",
             "evidenceOfCompletionReview": {
-              "outcome": null,
+              "outcome": "pass",
               "note": null
             }
           }
@@ -22023,6 +22023,369 @@
             "evidenceOfCompletionReview": {
               "outcome": "queried",
               "note": "The completion date on the certificate does not match the completion date on the claim details."
+            }
+          }
+        ],
+        "removedLearners": []
+      }
+    ]
+  },
+  {
+    "claimID": "I1Q-D5MJ-KQTU-A",
+    "claimType": "100",
+    "workplaceID": "A02944934",
+    "createdBy": "d.jones@evergreencare.com",
+    "status": "submitted",
+    "isPaymentPlan": null,
+    "createdDate": "2025-04-26T11:52:37.848Z",
+    "submissions": [
+      {
+        "submitter": "elias.thornton@evergreencare.com",
+        "submittedDate": "2026-12-04T21:44:51.273Z",
+        "processedBy": null,
+        "processedDate": null,
+        "trainingCode": "95/21",
+        "startDate": "2026-0-04T11:11:04.230Z",
+        "costDate": "2026-08-04T23:37:40.718Z",
+        "evidenceOfPayment": [
+          "proof-of-payment1.pdf"
+        ],
+        "evidenceOfPaymentReview": {
+          "outcome": null,
+          "note": null,
+          "paymentPlan": null,
+          "costPerLearner": null
+        },
+        "sharedCompletionDate": true,
+        "learners": [
+          {
+            "slotID": 1,
+            "learnerID": "NX 76 8F 30 D",
+            "learnerChanged": null,
+            "completionDate": "2026-11-18T03:41:19.489Z",
+            "evidenceOfCompletion": "certificate-212.pdf",
+            "evidenceOfCompletionReview": {
+              "outcome": null,
+              "note": null
+            }
+          },
+          {
+            "slotID": 2,
+            "learnerID": "LE 09 5F 94 M",
+            "learnerChanged": null,
+            "completionDate": "2026-11-18T03:41:19.489Z",
+            "evidenceOfCompletion": "certificate-212.pdf",
+            "evidenceOfCompletionReview": {
+              "outcome": null,
+              "note": null
+            }
+          },
+          {
+            "slotID": 3,
+            "learnerID": "BF 74 0F 46 L",
+            "learnerChanged": null,
+            "completionDate": "2026-11-18T03:41:19.489Z",
+            "evidenceOfCompletion": "certificate-212.pdf",
+            "evidenceOfCompletionReview": {
+              "outcome": null,
+              "note": null
+            }
+          },
+          {
+            "slotID": 4,
+            "learnerID": "UG 66 2F 97 F",
+            "learnerChanged": null,
+            "completionDate": "2026-11-18T03:41:19.489Z",
+            "evidenceOfCompletion": "certificate-212.pdf",
+            "evidenceOfCompletionReview": {
+              "outcome": null,
+              "note": null
+            }
+          },
+          {
+            "slotID": 5,
+            "learnerID": "HM 27 9F 18 T",
+            "learnerChanged": null,
+            "completionDate": "2026-11-18T03:41:19.489Z",
+            "evidenceOfCompletion": "certificate-212.pdf",
+            "evidenceOfCompletionReview": {
+              "outcome": null,
+              "note": null
+            }
+          },
+          {
+            "slotID": 6,
+            "learnerID": "GR 03 6F 10 P",
+            "learnerChanged": null,
+            "completionDate": "2026-11-18T03:41:19.489Z",
+            "evidenceOfCompletion": "certificate-212.pdf",
+            "evidenceOfCompletionReview": {
+              "outcome": null,
+              "note": null
+            }
+          },
+          {
+            "slotID": 7,
+            "learnerID": "NR 91 7F 72 O",
+            "learnerChanged": null,
+            "completionDate": "2026-11-18T03:41:19.489Z",
+            "evidenceOfCompletion": "certificate-212.pdf",
+            "evidenceOfCompletionReview": {
+              "outcome": null,
+              "note": null
+            }
+          },
+          {
+            "slotID": 8,
+            "learnerID": "QB 54 8F 21 X",
+            "learnerChanged": null,
+            "completionDate": "2026-11-18T03:41:19.489Z",
+            "evidenceOfCompletion": "certificate-212.pdf",
+            "evidenceOfCompletionReview": {
+              "outcome": null,
+              "note": null
+            }
+          },
+          {
+            "slotID": 9,
+            "learnerID": "AD 73 4F 97 L",
+            "learnerChanged": null,
+            "completionDate": "2026-11-18T03:41:19.489Z",
+            "evidenceOfCompletion": "Alvis-Ledner-completion-certificate.pdf",
+            "evidenceOfCompletionReview": {
+              "outcome": null,
+              "note": null
+            }
+          },
+          {
+            "slotID": 10,
+            "learnerID": "WB 34 5F 39 T",
+            "learnerChanged": null,
+            "completionDate": "2026-11-18T03:41:19.489Z",
+            "evidenceOfCompletion": "certificate-212.pdf",
+            "evidenceOfCompletionReview": {
+              "outcome": null,
+              "note": null
+            }
+          },
+          {
+            "slotID": 11,
+            "learnerID": "FB 88 2F 39 Z",
+            "learnerChanged": null,
+            "completionDate": "2026-11-18T03:41:19.489Z",
+            "evidenceOfCompletion": "certificate-212.pdf",
+            "evidenceOfCompletionReview": {
+              "outcome": null,
+              "note": null
+            }
+          },
+          {
+            "slotID": 12,
+            "learnerID": "WS 54 2F 01 E",
+            "learnerChanged": null,
+            "completionDate": "2026-11-18T03:41:19.489Z",
+            "evidenceOfCompletion": "certificate-212.pdf",
+            "evidenceOfCompletionReview": {
+              "outcome": null,
+              "note": null
+            }
+          },
+          {
+            "slotID": 13,
+            "learnerID": "XY 32 8F 00 J",
+            "learnerChanged": null,
+            "completionDate": "2026-11-18T03:41:19.489Z",
+            "evidenceOfCompletion": "certificate-212.pdf",
+            "evidenceOfCompletionReview": {
+              "outcome": null,
+              "note": null
+            }
+          },
+          {
+            "slotID": 14,
+            "learnerID": "HA 93 7F 69 Q",
+            "learnerChanged": null,
+            "completionDate": "2026-11-18T03:41:19.489Z",
+            "evidenceOfCompletion": "certificate-212.pdf",
+            "evidenceOfCompletionReview": {
+              "outcome": null,
+              "note": null
+            }
+          },
+          {
+            "slotID": 15,
+            "learnerID": "YD 45 1F 75 I",
+            "learnerChanged": null,
+            "completionDate": "2026-11-18T03:41:19.489Z",
+            "evidenceOfCompletion": "certificate-212.pdf",
+            "evidenceOfCompletionReview": {
+              "outcome": null,
+              "note": null
+            }
+          },
+          {
+            "slotID": 16,
+            "learnerID": "NX 76 8F 30 D",
+            "learnerChanged": null,
+            "completionDate": "2026-11-18T03:41:19.489Z",
+            "evidenceOfCompletion": "certificate-212.pdf",
+            "evidenceOfCompletionReview": {
+              "outcome": null,
+              "note": null
+            }
+          },
+          {
+            "slotID": 17,
+            "learnerID": "CL 74 2F 71 G",
+            "learnerChanged": null,
+            "completionDate": "2026-11-18T03:41:19.489Z",
+            "evidenceOfCompletion": "certificate-212.pdf",
+            "evidenceOfCompletionReview": {
+              "outcome": null,
+              "note": null
+            }
+          },
+          {
+            "slotID": 18,
+            "learnerID": "UH 04 6F 47 V",
+            "learnerChanged": null,
+            "completionDate": "2026-11-18T03:41:19.489Z",
+            "evidenceOfCompletion": "certificate-212.pdf",
+            "evidenceOfCompletionReview": {
+              "outcome": null,
+              "note": null
+            }
+          },
+          {
+            "slotID": 19,
+            "learnerID": "LL 36 2F 22 A",
+            "learnerChanged": null,
+            "completionDate": "2026-11-18T03:41:19.489Z",
+            "evidenceOfCompletion": "certificate-212.pdf",
+            "evidenceOfCompletionReview": {
+              "outcome": null,
+              "note": null
+            }
+          },
+          {
+            "slotID": 20,
+            "learnerID": "QX 32 6F 41 Q",
+            "learnerChanged": null,
+            "completionDate": "2026-11-18T03:41:19.489Z",
+            "evidenceOfCompletion": "Adela-Miller-completion-certificate.pdf",
+            "evidenceOfCompletionReview": {
+              "outcome": null,
+              "note": null
+            }
+          },
+          {
+            "slotID": 21,
+            "learnerID": "WV 15 0F 13 V",
+            "learnerChanged": null,
+            "completionDate": "2026-11-18T03:41:19.489Z",
+            "evidenceOfCompletion": "certificate-212.pdf",
+            "evidenceOfCompletionReview": {
+              "outcome": null,
+              "note": null
+            }
+          },
+          {
+            "slotID": 22,
+            "learnerID": "EL 78 2F 05 S",
+            "learnerChanged": null,
+            "completionDate": "2026-11-18T03:41:19.489Z",
+            "evidenceOfCompletion": "certificate-212.pdf",
+            "evidenceOfCompletionReview": {
+              "outcome": null,
+              "note": null
+            }
+          },
+          {
+            "slotID": 23,
+            "learnerID": "KZ 79 0F 13 Z",
+            "learnerChanged": null,
+            "completionDate": "2026-11-18T03:41:19.489Z",
+            "evidenceOfCompletion": "Aron-Effertz-Stroman-completion-certificate.pdf",
+            "evidenceOfCompletionReview": {
+              "outcome": null,
+              "note": null
+            }
+          },
+          {
+            "slotID": 24,
+            "learnerID": "CW 99 7F 83 J",
+            "learnerChanged": null,
+            "completionDate": "2026-11-18T03:41:19.489Z",
+            "evidenceOfCompletion": "certificate-212.pdf",
+            "evidenceOfCompletionReview": {
+              "outcome": null,
+              "note": null
+            }
+          },
+          {
+            "slotID": 25,
+            "learnerID": "BU 26 7F 00 Y",
+            "learnerChanged": null,
+            "completionDate": "2026-11-18T03:41:19.489Z",
+            "evidenceOfCompletion": "certificate-212.pdf",
+            "evidenceOfCompletionReview": {
+              "outcome": null,
+              "note": null
+            }
+          },
+          {
+            "slotID": 26,
+            "learnerID": "ZX 51 96 87 D",
+            "learnerChanged": null,
+            "completionDate": "2026-11-18T03:41:19.489Z",
+            "evidenceOfCompletion": "Braxton-Schiller-completion-certificate.pdf",
+            "evidenceOfCompletionReview": {
+              "outcome": null,
+              "note": null
+            }
+          },
+          {
+            "slotID": 27,
+            "learnerID": "BF 73 4F 97 L",
+            "learnerChanged": null,
+            "completionDate": "2026-11-18T03:41:19.489Z",
+            "evidenceOfCompletion": "certificate-212.pdf",
+            "evidenceOfCompletionReview": {
+              "outcome": null,
+              "note": null
+            }
+          },
+          {
+            "slotID": 28,
+            "learnerID": "KQ 01 7F 72 D",
+            "learnerChanged": null,
+            "completionDate": "2026-11-18T03:41:19.489Z",
+            "evidenceOfCompletion": "certificate-212.pdf",
+            "evidenceOfCompletionReview": {
+              "outcome": null,
+              "note": null
+            }
+          },
+          {
+            "slotID": 29,
+            "learnerID": "HE 58 1F 80 U",
+            "learnerChanged": null,
+            "completionDate": "2026-11-18T03:41:19.489Z",
+            "evidenceOfCompletion": "Ava-Gorczany-completion-certificate.pdf",
+            "evidenceOfCompletionReview": {
+              "outcome": null,
+              "note": null
+            }
+          },
+          {
+            "slotID": 30,
+            "learnerID": "HB 78 2F 15 O",
+            "learnerChanged": null,
+            "completionDate": "2026-11-18T03:41:19.489Z",
+            "evidenceOfCompletion": "certificate-212.pdf",
+            "evidenceOfCompletionReview": {
+              "outcome": null,
+              "note": null
             }
           }
         ],

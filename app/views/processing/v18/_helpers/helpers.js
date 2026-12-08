@@ -636,4 +636,14 @@ function generateNoteID() {
   return `${letters}-${numbers}`;
 }
 
-module.exports = { checkNote, generateNoteID, createOrg, loadJSONFromFile, loadData, formatDate, checkRefFormat, signatoryCheck, validNumberCheck, isValidOrgSearch, getMostRelevantSubmission, findCourseByCode, findLearnerById, flattenUsers, sortSubmissionsByDate, findUser, findOrg, sortSubmissionsForTable, checkClaimProcess, determineOutcome, isInternalOMMT, getOverallStatus, sortAlphabetically, checkDone, checkProcessingState, buildSlotComparison, orderSubmissions, findFirstLearnerWithoutOutcome }
+function generatecreatedByList(organisation) {
+  let names = [{name: organisation.signatory.active.givenName + " " + organisation.signatory.active.familyName, email: organisation.signatory.active.email}]
+
+  for (const user of organisation.users.active) {
+    names.push({name: user.givenName + " " + user.familyName, email: user.email})
+  }
+  return names
+
+}
+
+module.exports = { generatecreatedByList, checkNote, generateNoteID, createOrg, loadJSONFromFile, loadData, formatDate, checkRefFormat, signatoryCheck, validNumberCheck, isValidOrgSearch, getMostRelevantSubmission, findCourseByCode, findLearnerById, flattenUsers, sortSubmissionsByDate, findUser, findOrg, sortSubmissionsForTable, checkClaimProcess, determineOutcome, isInternalOMMT, getOverallStatus, sortAlphabetically, checkDone, checkProcessingState, buildSlotComparison, orderSubmissions, findFirstLearnerWithoutOutcome }
