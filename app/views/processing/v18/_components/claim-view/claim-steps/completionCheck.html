@@ -7,11 +7,11 @@
 
 <form action="../claim-completion-handler" method="post" novalidate>
     <span class="govuk-caption-m">Review completion</span>
-    <h3 class="govuk-heading-m">Learner {{data.learnerCount}} of {{submission.learners | length}}</h3>
+    <h2 class="govuk-heading-m">Learner {{data.learnerCount}} of {{submission.learners | length}}</h2>
     {% include "../claim-sections/evidence-of-completion-card.html" %}
 
     <div class="govuk-form-group {% if data.completionResponseIncomplete %}govuk-form-group--error {% endif %}" id="completion-review">
-        <fieldset class="govuk-fieldset" aria-describedby="completion-hint">
+        <fieldset class="govuk-fieldset" {% if data.completionResponseIncomplete %}aria-describedby="completion-review-error"{% endif %}>
             <legend class="govuk-fieldset__legend govuk-fieldset__legend--s">
                 Does the completion evidence for {{learner.givenName}} {{learner.familyName}} meet the required criteria?
             </legend>
@@ -50,9 +50,9 @@
     <div class="govuk-radios__conditional govuk-radios__conditional--hidden processing__conditional" id="conditional-queried-notes">
         <div class="govuk-form-group govuk-character-count {% if data.completionQueriedNoteIncomplete or data.completionQueriedNoteTooLong %}govuk-form-group--error {% endif %}"
             data-module="govuk-character-count" data-maxlength="1500">
-            <legend class="govuk-fieldset__legend govuk-fieldset__legend--s">
+            <label class="govuk-fieldset__legend govuk-fieldset__legend--s" for="completionQueriedNote">
                 What action does the organisation need to take?
-            </legend>
+            </label>
             <div id="completionQueriedNote-hint" class="govuk-hint">
                 This note tells the organisation what edits they need to make to this learner
             </div>
@@ -79,9 +79,9 @@
     <div class="govuk-radios__conditional govuk-radios__conditional--hidden processing__conditional" id="conditional-reject-notes">
         <div class="govuk-form-group govuk-character-count {% if data.completionRejectNoteIncomplete or data.completionRejectNoteTooLong %}govuk-form-group--error {% endif %}"
             data-module="govuk-character-count" data-maxlength="1500">
-            <legend class="govuk-fieldset__legend govuk-fieldset__legend--s">
+            <label class="govuk-fieldset__legend govuk-fieldset__legend--s" for="completionRejectNote">
                 Why has this learner been rejected?
-            </legend>
+            </label>
             <div id="completionRejectNote-hint" class="govuk-hint">
                 This note tells the organisation why this learner needs to be removed from this claim
             </div>

@@ -10,16 +10,27 @@
     </div>
     <nav class="moj-side-navigation nav-scrollable" aria-label="Side navigation" id="moj-side-navigation">
         {% if ((claim.claimType != "40" or (claim.claimType == "40" and claim.isPaymentPlan)) and not (submission.trainingCode | isInternalOMMT)) %}
-            <h4 class="moj-side-navigation__title">Payment evidence</h4>
+            <h2 class="moj-side-navigation__title">Payment evidence</h2>
             <ul class="govuk-task-list">
                 <li class="govuk-task-list__item govuk-task-list__item--with-link side-nav-item {% if (data.claimStep == "payment") %}side-nav-item-active{% endif %}" id="tracker-payment ">
-                    <div class="govuk-task-list__name-and-hint">
+                    <div class="govuk-task-list__name-and-hint" >
                         {% if (data.claimStep == "payment") %}
                             <div class="side-nav-link">Review evidence</div>
                         {% else %}
-                            <a class="govuk-link govuk-task-list__link govuk-link--no-visited-state side-nav-link" href="../process-step-handler?stage=payment" aria-describedby="payment-status">Review evidence</a>
+                            <a class="govuk-link govuk-task-list__link govuk-link--no-visited-state side-nav-link" href="../process-step-handler?stage=payment" aria-label="Review payment evidence" {% if hasPaymentStatus %}aria-describedby="payment-status"{% endif %} >Review evidence</a>
                         {% endif %}
                     </div>
+                    {% if submission.inProgress.payment %}
+                    <div class="govuk-task-list__status outcome-wrapper" id="payment-status">
+                        <strong class="govuk-tag govuk-tag--light-blue">In progress</strong>
+                    </div>
+                    {% elif paymentIsDone %}
+                    <div class="govuk-task-list__status outcome-wrapper" id="payment-status">
+                        {{ submission.evidenceOfPaymentReview.outcome | learnerProcessedTag }}
+                    </div>
+                    {% else %}
+                    {% set paymentCompleted = false %}
+                    {% endif %}
                     {% set paymentIsDone = submission.evidenceOfPaymentReview | checkDone("payment", claim, submission.trainingCode) %}
                     {% if (submission.inProgress.payment) %}
                         <strong class="govuk-tag govuk-tag--light-blue">In progress</strong>
@@ -34,7 +45,7 @@
             </ul>
         {% endif %}
         {% if claim.claimType != "60" %}
-            <h4 class="moj-side-navigation__title">Completion evidence</h4>
+            <h2 class="moj-side-navigation__title">Completion evidence</h2>
             <ul class="govuk-task-list">
                 {% for learner in sortedLearners %}
                     {% set learnerInfo = learner.learnerID | findLearner %}
@@ -43,7 +54,7 @@
                             {% if (data.claimStep == "completion") and (loop.index == data.learnerCount) %}
                                 <div class="side-nav-link">{{learnerInfo.givenName}} {{learnerInfo.familyName}}</div>
                             {% else %}
-                                <a class="govuk-link govuk-task-list__link govuk-link--no-visited-state side-nav-link" href="../process-step-handler?stage=completion&learnerNo={{loop.index}}" aria-describedby="learner-{{loop.index}}-status">
+                                <a class="govuk-link govuk-task-list__link govuk-link--no-visited-state side-nav-link" href="../process-step-handler?stage=completion&learnerNo={{loop.index}}">
                                     {{learnerInfo.givenName}} {{learnerInfo.familyName}}
                                 </a>
                             {% endif %}
@@ -53,7 +64,7 @@
                         {% if (submission.inProgress.completion != null and loop.index in submission.inProgress.completion) %}
                             <strong class="govuk-tag govuk-tag--light-blue">In progress</strong>
                         {% elif (completionIsDone) %}
-                            <div class="govuk-task-list__status outcome-wrapper">
+                            <div class="govuk-task-list__status outcome-wrapper" aria-describedby="learner-{{loop.index}}-status">
                                 <div id="learner-{{loop.index}}-status">{{ learner.evidenceOfCompletionReview.outcome | learnerProcessedTag }}</div>
                             </div>
                         

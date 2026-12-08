@@ -1,6 +1,6 @@
 <form action="../claim-payment-handler" method="post" novalidate>
     <span class="govuk-caption-m">Review payment</span>
-    <h3 class="govuk-heading-m">Payment evidence</h3>
+    <h2 class="govuk-heading-m">Payment evidence</h2>
 
     {% if (claim.isPaymentPlan and claim.claimType == "40") %} 
     <p class="govuk-body">The organisation has only provided payment evidence for 60% of the training cost.</p>
@@ -9,7 +9,7 @@
     {% include "../claim-sections/evidence-of-payment-card.html" %}
 
     <div class="govuk-form-group {% if data.paymentResponseIncomplete %}govuk-form-group--error {% endif %}" id="payment-review">
-        <fieldset class="govuk-fieldset" aria-describedby="payment-hint">
+        <fieldset class="govuk-fieldset" {% if data.paymentResponseIncomplete %}aria-describedby="payment-review-error"{% endif %}>
             <legend class="govuk-fieldset__legend govuk-fieldset__legend--s">
                 Does the payment evidence meet the required criteria?
             </legend>
@@ -114,9 +114,9 @@
     <div class="govuk-radios__conditional govuk-radios__conditional--hidden processing__conditional" id="conditional-payment-queried">
         <div class="govuk-form-group govuk-character-count {% if data.paymentQueriedNoteIncomplete or data.paymentQueriedNoteTooLong %}govuk-form-group--error{% endif %}" 
         data-module="govuk-character-count" data-maxlength="1500">
-            <legend class="govuk-fieldset__legend govuk-fieldset__legend--s">
+            <label class="govuk-fieldset__legend govuk-fieldset__legend--s" for="paymentQueriedNote">
                 What action does the organisation need to take?
-            </legend>
+            </label>
             <div id="paymentQueriedNote-hint" class="govuk-hint">
                 This note tells the submitter what edits they need to make before they resubmit this claim
             </div>
@@ -142,9 +142,9 @@
     <div class="govuk-radios__conditional govuk-radios__conditional--hidden processing__conditional" id="conditional-payment-reject">
         <div class="govuk-form-group govuk-character-count {% if data.paymentRejectNoteIncomplete or data.paymentRejectNoteTooLong %}govuk-form-group--error{% endif %}" 
             data-module="govuk-character-count" data-maxlength="1500">
-             <legend class="govuk-fieldset__legend govuk-fieldset__legend--s">
+             <label class="govuk-fieldset__legend govuk-fieldset__legend--s" for="paymentRejectNote">
                 Why has this claim been rejected?
-            </legend>
+            </label>
             <div id="payment-reject-note-hint" class="govuk-hint">
                 This note tells the submitter why their claim has been rejected
             </div>
@@ -158,10 +158,8 @@
                     <span class="govuk-visually-hidden">Error:</span>Rejection note must be 1,500 characters or less
                 </p>
             {% endif %}
-            <textarea
-                class="govuk-textarea govuk-js-character-count {% if data.paymentRejectNoteIncomplete or data.paymentRejectNoteTooLong%}govuk-textarea--error{% endif %}"
-                id="paymentRejectNote" name="paymentRejectNote" rows="21"
-                aria-describedby="paymentRejectNote-info paymentRejectNote-hint">{% if submission.evidenceOfPaymentReview.outcome=='fail' %}{{ data.paymentRejectNote or submission.evidenceOfPaymentReview.note or '' }}{% else %}{{ data.paymentRejectNote or '' }}{% endif %}</textarea>
+            <textarea class="govuk-textarea govuk-js-character-count {% if data.paymentRejectNoteIncomplete or data.paymentRejectNoteTooLong%}govuk-textarea--error{% endif %}" id="paymentRejectNote" name="paymentRejectNote" rows="21"
+                aria-describedby="paymentRejectNote-info payment-reject-note-hint">{% if submission.evidenceOfPaymentReview.outcome=='fail' %}{{ data.paymentRejectNote or submission.evidenceOfPaymentReview.note or '' }}{% else %}{{ data.paymentRejectNote or '' }}{% endif %}</textarea>
             <div id="paymentRejectNote-info" class="govuk-hint govuk-character-count__message">
                 You can enter up to 1,500 characters
             </div>

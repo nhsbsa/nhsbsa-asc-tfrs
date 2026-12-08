@@ -1,4 +1,4 @@
-<h3 class="govuk-heading-m" id="submitter">Submitter</h3>
+<h2 class="govuk-heading-m" id="submitter">Submitter</h2>
 <dl class="govuk-summary-list">
     <div class="govuk-summary-list__row">
         <dt class="govuk-summary-list__key">
@@ -39,14 +39,14 @@
 </dl>
 
 <div style="display: flex; justify-content: space-between; align-items: center;">
-    <h3 class="govuk-heading-m" id="training">
+    <h2 class="govuk-heading-m" id="training">
     Training
     {% if data.claimScreen == "inProgress" %}
         {% if ((claim.claimType == "100" or claim.claimType == "60") and claim | checkIfChanged("training")) %}
             <strong class="govuk-tag">Edited</strong>
         {% endif %}
     {% endif %}
-    </h3>
+    </h2>
     {% if data.claimScreen == "inProgress" %}
         {% if ((claim.claimType == "100" or claim.claimType == "60") and claim | checkIfChanged("training")) %}
             <a class="govuk-link" style="font-size: 19px; padding-bottom: 20px;"href="../view-previous-submissions-handler?navigateTo=training">View edits</a>
@@ -99,7 +99,7 @@
     </div>
 </dl>
 
-<h3 class="govuk-heading-m" id="dates">Dates</h3>
+<h2 class="govuk-heading-m" id="dates">Dates</h2>
 <dl class="govuk-summary-list">
     <div class="govuk-summary-list__row govuk-summary-list__row--no-actions">
         <dt class="govuk-summary-list__key">
@@ -170,14 +170,14 @@
 </dl>
 
 <div style="display: flex; justify-content: space-between; align-items: center;">
-    <h3 class="govuk-heading-m" id="learner">
+    <h2 class="govuk-heading-m" id="learner">
     Learner{%if submission.learners.length > 1%}s{%endif%}
     {% if data.claimScreen == "inProgress" %}
         {% if ((claim.claimType == "100" or claim.claimType == "60") and claim | checkIfChanged("learners")) or ( claim.claimType == "40" and claim.isPaymentPlan == true and claim | checkIfChanged("learners"))%}
             <strong class="govuk-tag">Edited</strong>
         {% endif %}
     {% endif %}
-    </h3>
+    </h2>
     {% if data.claimScreen == "inProgress" %}
         {% if ((claim.claimType == "100" or claim.claimType == "60") and claim | checkIfChanged("learners")) or ( claim.claimType == "40" and claim.isPaymentPlan == true and claim | checkIfChanged("learners"))%}
             <a class="govuk-link" style="font-size: 19px; padding-bottom: 20px;"href="../view-previous-submissions-handler?navigateTo=learners">View edits</a>
