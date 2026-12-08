@@ -679,6 +679,7 @@ router.post('/claim-completion-handler', function (req, res) {
     if (completionResponse != null) {
       claim.status = "inProgress"
     }
+
     delete req.session.data.completion
     delete req.session.data.completionRejectNote
     delete req.session.data.completionQueriedNote
