@@ -1051,23 +1051,50 @@
             "delay": 500
         },
         {
-            "label": "claim-add-start-date",
-            "url": "http://localhost:3000/claims/v27/backstop/start-date",
+            "label": "claim-add-start-date-queried",
+            "url": "http://localhost:3000/claims/v27/backstop/start-date?statusID=queried",
+            "delay": 500
+        },
+
+        {
+            "label": "claim-add-start-date-not-yet-submitted",
+            "url": "http://localhost:3000/claims/v27/backstop/start-date?statusID=not-yet-submitted",
+            "delay": 500
+        },
+
+        {
+            "label": "claim-add-start-date-queried-missing-error",
+            "url": "http://localhost:3000/claims/v27/backstop/start-date?statusID=queried&&error=missing",
             "delay": 500
         },
         {
-            "label": "claim-add-start-date-missing-error",
-            "url": "http://localhost:3000/claims/v27/backstop/start-date?error=missing",
+            "label": "claim-add-start-date-not-yet-submitted-missing-error",
+            "url": "http://localhost:3000/claims/v27/backstop/start-date?statusID=not-yet-submitted&&error=missing",
             "delay": 500
         },
         {
             "label": "claim-add-start-date-policy-error",
-            "url": "http://localhost:3000/claims/v27/backstop/start-date?error=policy",
+            "url": "http://localhost:3000/claims/v27/backstop/start-date?statusID=queried&&error=policy",
+            "delay": 500
+        },
+        {
+            "label": "claim-add-start-date-not-yet-submitted-policy-error",
+            "url": "http://localhost:3000/claims/v27/backstop/start-date?statusID=not-yet-submitted&&error=policy",
             "delay": 500
         },
         {
             "label": "claim-add-start-date-future-error",
-            "url": "http://localhost:3000/claims/v27/backstop/start-date?error=future",
+            "url": "http://localhost:3000/claims/v27/backstop/start-date?statusID=queried&&error=future",
+            "delay": 500
+        },
+        {
+            "label": "claim-add-start-date-not-yet-submitted-future-error",
+            "url": "http://localhost:3000/claims/v27/backstop/start-date?statusID=not-yet-submitted&&error=future",
+            "delay": 500
+        },
+        {
+            "label": "claim-add-start-date-queried-future-error",
+            "url": "http://localhost:3000/claims/v27/backstop/start-date?statusID=queried&&error=future",
             "delay": 500
         },
         {
@@ -1111,23 +1138,70 @@
             "delay": 500
         },
         {
-            "label": "claim-add-completion-date",
-            "url": "http://localhost:3000/claims/v27/backstop/completion-date?type=100",
+            "label": "claim-add-completion-date-100-queried-single-learner",
+            "url": "http://localhost:3000/claims/v27/backstop/completion-date?type=100&statusID=queried&learnerCount=single",
             "delay": 500
         },
         {
-            "label": "claim-add-completion-date-missing-error",
-            "url": "http://localhost:3000/claims/v27/backstop/completion-date?type=100&error=missing",
+            "label": "claim-add-completion-date-100-not-yet-submitted-single-learner",
+            "url": "http://localhost:3000/claims/v27/backstop/completion-date?type=100&statusID=not-yet-submitted&learnerCount=single",
             "delay": 500
         },
         {
-            "label": "claim-add-completion-date-future-error",
-            "url": "http://localhost:3000/claims/v27/backstop/completion-date?type=100&error=future",
+            "label": "claim-add-completion-date-100-not-yet-submitted-multiple-learners",
+            "url": "http://localhost:3000/claims/v27/backstop/completion-date?type=100&statusID=not-yet-submitted&learnerCount=multi&sharedCompletionDate=false",
             "delay": 500
         },
         {
-            "label": "claim-add-completion-date-40-completionDate-error",
-            "url": "http://localhost:3000/claims/v27/backstop/completion-date?type=40&error=policy",
+            "label": "claim-add-completion-date-100-not-yet-submitted-multiple-learners-shared-completion",
+            "url": "http://localhost:3000/claims/v27/backstop/completion-date?type=100&statusID=not-yet-submitted&learnerCount=multi&sharedCompletionDate=true",
+            "delay": 500
+        },
+        {
+            "label": "claim-add-completion-date-100-queried-multiple-learners",
+            "url": "http://localhost:3000/claims/v27/backstop/completion-date?type=100&statusID=queried&learnerCount=multi",
+            "delay": 500
+        },
+    
+        {
+            "label": "claim-add-completion-date-error-not-yet-submitted-missing",
+            "url": "http://localhost:3000/claims/v27/backstop/completion-date?type=100&statusID=not-yet-submitted&learnerCount=single&error=missing",
+            "delay": 500
+        },
+        {
+            "label": "claim-add-completion-date-error-not-yet-submitted-multi-learner-shared-completion-date-missing",
+            "url": "http://localhost:3000/claims/v27/backstop/completion-date?type=100&statusID=not-yet-submitted&learnerCount=multi&sharedCompletionDate=true&error=missing",
+            "delay": 500
+        },
+        {
+            "label": "claim-add-completion-date-error-queried-missing",
+            "url": "http://localhost:3000/claims/v27/backstop/completion-date?type=100&statusID=queried&learnerCount=single&error=missing",
+            "delay": 500
+        },
+        {
+            "label": "claim-add-completion-date-error-queried-future-date",
+            "url": "http://localhost:3000/claims/v27/backstop/completion-date?type=100&statusID=queried&learnerCount=single&error=future",
+            "delay": 500
+        },
+        {
+            "label": "claim-add-completion-date-error-not-yet-submitted-future-date",
+            "url": "http://localhost:3000/claims/v27/backstop/completion-date?type=100&statusID=not-yet-submitted&learnerCount=single&error=future",
+            "delay": 500
+        },
+             {
+            "label": "claim-add-completion-date-error-not-yet-submitted-multi-learner-shared-completion-future-date",
+            "url": "http://localhost:3000/claims/v27/backstop/completion-date?type=100&statusID=not-yet-submitted&learnerCount=multi&sharedCompletionDate=true&error=future",
+            "delay": 500
+        },
+
+        {
+            "label": "claim-add-completion-date--error-40-not-yet-submitted-policy",
+            "url": "http://localhost:3000/claims/v27/backstop/completion-date?type=40&statusID=not-yet-submitted&error=policy",
+            "delay": 500
+        },
+        {
+            "label": "claim-add-completion-date-40-queried-policy-error",
+            "url": "http://localhost:3000/claims/v27/backstop/completion-date?type=40&statusID=queried&error=policy",
             "delay": 500
         },
         {
@@ -1584,7 +1658,33 @@
             "label": "claim-remove-learner-confirmation",
             "url": "http://localhost:3000/claims/v27/backstop/remove-learner-confirmation",
             "delay": 500
+        },
+        {
+            "label": "claim-missed-submission-window-100-single-learner",
+            "url": "http://localhost:3000/claims/v27/backstop/missed-submission-window?type=100&learner=single",
+            "delay": 500
+        },
+        {
+            "label": "claim-missed-submission-window-100-multi-learner-shared-completion",
+            "url": "http://localhost:3000/claims/v27/backstop/missed-submission-window?type=100&learner=multi&completion=shared",
+            "delay": 500
+        },
+        {
+            "label": "claim-missed-submission-window-100-multi-learner-different-completion",
+            "url": "http://localhost:3000/claims/v27/backstop/missed-submission-window?type=100&learner=multi&completion=different",
+            "delay": 500
+        },
+        {
+            "label": "claim-missed-submission-window-60",
+            "url": "http://localhost:3000/claims/v27/backstop/missed-submission-window?type=60",
+            "delay": 500
+        },
+        {
+            "label": "claim-missed-submission-window-40",
+            "url": "http://localhost:3000/claims/v27/backstop/missed-submission-window?type=40",
+            "delay": 500
         }
+
     ],
     "paths": {
         "bitmaps_reference": "app/views/claims/v27/_backstop/screenshots",

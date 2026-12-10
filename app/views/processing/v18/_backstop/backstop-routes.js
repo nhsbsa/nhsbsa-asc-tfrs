@@ -901,7 +901,7 @@ router.get('/view-org-users', function (req, res) {
         break;
 
         case "4":
-        req.session.data.orgID = "B52698456";
+        req.session.data.orgID = "F87223491";
         if ( resend == "true") {
             req.session.data.name = "jane.crow@fandly.com"
             req.session.data.invite = "success"
@@ -1037,6 +1037,8 @@ router.get('/view-bank-details', function (req, res) {
 
 router.get('/verify-bank-details', function (req, res) {
     const accessPayResult = req.session.data.accessPayResult
+    const error = req.query.error || req.session.data?.error;
+    const partialMatchNote = req.session.data.partialMatchNote
 
     delete req.session.data
     req.session.data = {
@@ -1048,6 +1050,29 @@ router.get('/verify-bank-details', function (req, res) {
     };
 
     loadData(req)
+    // Error state
+    if (error === "bankDetailsVerificationIncomplete") {
+        req.session.data.bankDetailsVerificationIncomplete = "true";
+    
+    } else if (error === "partialMatchNoteIncomplete") {
+        req.session.data.partialMatchNoteIncomplete = "true";
+
+    } if (error === "fullMatchScreenshotMissing") {
+        req.session.data.fullMatch = "true";
+        req.session.data.fullMatchScreenshotMissing = "true";
+        
+    } if (error === "partialMatchScreenshotMissing" && "partialMatchNoteIncomplete") {
+        req.session.data.partialMatch = "true";
+        req.session.data.partialMatchScreenshotMissing = "true";
+        req.session.data.partialMatchNoteIncomplete = "true";
+
+    } if (error === "noMatchScreenshotMissing" && "noMatchNoteIncomplete") {
+        req.session.data.partialMatch = "true";
+        req.session.data.noMatchScreenshotMissing = "true";
+        req.session.data.noMatchNoteIncomplete = "true";
+    }
+
+    
 
     // Redirect to the page you want to screenshot
     res.redirect('../verify-bank-details/accessPay-result');
@@ -1238,6 +1263,144 @@ router.get('/confirm-SRO-details-change', function (req, res) {
 
     // Redirect to the page you want to screenshot
     res.redirect('../change-sro/updated-signatory-invitation');
+});
+
+router.get('/org-view-main', function (req, res) {
+
+    const orgTab = req.query.orgTab || req.session.data?.orgTab;
+    const error = req.query.error || req.session.data?.error;
+    const notes = req.query.notes || req.session.data?.notes;
+    
+    delete req.session.data;
+
+    if (orgTab === "org-notes") {
+    req.session.data = {
+        area: 'Processing',
+        userType: "processor",
+        orgID: "A02944934",
+        orgTab: orgTab
+    };
+    } else if (orgTab === "singleClaim") {
+        req.session.data = {
+        area: 'Processing',
+        userType: "processor",
+        orgID: "A02944934",
+        id: "DEU-QBG9-WJ3U-A",
+        claimScreen: "claimNotes",
+        orgTab: orgTab
+    };
+    } else {
+        req.session.data = {
+            area: 'Processing',
+            userType: "processor",
+            orgID: "A02944934"
+        };
+}
+
+// No notes
+    if (orgTab === "org-notes" && notes === "none") {
+        req.session.data = {
+            notes: "none",
+            area: 'Processing',
+            userType: "processor",
+            orgID: "G91371231",
+            orgTab: orgTab
+    
+        };
+    } else if (orgTab === "singleClaim" && notes === "none") {  
+        req.session.data = {
+            notes: "none",
+            area: 'Processing',
+            userType: "processor",
+            orgID: "A02944934",
+            id: "1VL-F4AI-31U6-A",
+            claimScreen: "claimNotes",
+            orgTab: orgTab
+           
+        };
+    }
+// Error state
+    if (error === "noreply") {
+        req.session.data.noteID = "ABC-123";
+        req.session.data.Textarea = "";
+            req.session.data.submitError = {
+                replyTextarea: "",
+                noteID: "ABC-123",
+                type: "noteMissing"
+        };
+
+    }
+    loadData(req, "A02944934")
+
+    // Redirect to the page you want to screenshot
+    res.redirect('../organisation/org-view-main');
+});
+
+router.get('/create-note', function (req, res) {
+    const orgTab = req.query.orgTab || req.session.data?.orgTab;
+    const error = req.query.error || req.session.data?.error;
+    
+    delete req.session.data;
+   if (orgTab === "org-notes") {
+    req.session.data = {
+        area: 'Processing',
+        userType: "processor",
+        orgID: "A02944934",
+        orgTab: orgTab
+    };
+    } else if (orgTab === "singleClaim") {
+        req.session.data = {
+        area: 'Processing',
+        userType: "processor",
+        orgID: "A02944934",
+        id: "DEU-QBG9-WJ3U-A",
+        claimScreen: "claimNotes",
+        orgTab: orgTab
+    };
+    } else {
+        req.session.data = {
+            area: 'Processing',
+            userType: "processor",
+            orgID: "A02944934",
+            orgTab: orgTab
+        };
+    }
+// Error states
+    if (error === "missing-note") {
+        req.session.data.noteContent = "";
+        req.session.data.noteCategories = ["Org update","Claim update"];
+        req.session.data.noteSubmitError = {
+            area: 'Processing',
+            userType: "processor",
+            orgID: "A02944934",
+            orgTab: "org-notes",
+            noteContent: "missing",
+            noteCategories: "valid",
+            valid: false
+
+        };
+    }
+    else if (error === "missing-category") {
+        req.session.data.noteContent = "This is a test note.";
+        req.session.data.noteCategories = [];
+        req.session.data.noteSubmitError = {
+            noteContent: "valid",
+            noteCategories: "missing",
+            valid: false
+        };
+    }
+    else if (error === "missing-note-and-missing-category") {
+        req.session.data.noteContent = "";
+        req.session.data.noteCategories = [];
+        req.session.data.noteSubmitError = {
+            noteContent: "missing",
+            noteCategories: "missing",
+            valid: false
+        };
+    }
+        loadData(req, "A02944934")
+    // Redirect to the page you want to screenshot
+    res.redirect('../organisation/create-note');
 });
 
 

@@ -1361,63 +1361,89 @@
             "delay": 500
         },
         {
-            "label": "bank-details-not-yet-added",
+            "label": "bank-details-not-yet-added-qa",
             "url": "http://localhost:3000/processing/v18/backstop/view-bank-details?userType=leadProcessor&scenario=1",
             "delay": 500
         },
         {
-            "label": "bank-details-not-yet-added",
+            "label": "bank-details-not-yet-added-processor",
             "url": "http://localhost:3000/processing/v18/backstop/view-bank-details?userType=processor&scenario=1",
             "delay": 500
         },
         {
-            "label": "bank-details-submitted",
+            "label": "bank-details-submitted-full-view-qa",
             "url": "http://localhost:3000/processing/v18/backstop/view-bank-details?userType=leadProcessor&scenario=2",
             "delay": 500
         },
         {
-            "label": "bank-details-submitted",
+            "label": "bank-details-submitted-processor",
             "url": "http://localhost:3000/processing/v18/backstop/view-bank-details?userType=processor&scenario=2",
             "delay": 500
         },
         {
-            "label": "bank-details-verified-full-match",
+            "label": "bank-details-verified-full-match-qa",
             "url": "http://localhost:3000/processing/v18/backstop/view-bank-details?userType=leadProcessor&scenario=5",
             "delay": 500
         },
         {
-            "label": "bank-details-verified-full-match",
+            "label": "bank-details-verified-full-match-processor",
             "url": "http://localhost:3000/processing/v18/backstop/view-bank-details?userType=processor&scenario=5",
             "delay": 500
         },
         {
-            "label": "bank-details-verified-partial-match",
+            "label": "bank-details-verified-partial-match-qa",
             "url": "http://localhost:3000/processing/v18/backstop/view-bank-details?userType=leadProcessor&scenario=3",
             "delay": 500
         },
         {
-            "label": "bank-details-verified-partial-match",
+            "label": "bank-details-verified-partial-match-processor",
             "url": "http://localhost:3000/processing/v18/backstop/view-bank-details?userType=processor&scenario=3",
             "delay": 500
         },
         {
-            "label": "bank-details-verification-failed",
+            "label": "bank-details-verification-failed-qa",
             "url": "http://localhost:3000/processing/v18/backstop/view-bank-details?userType=leadProcessor&scenario=4",
             "delay": 500
         },
         {
-            "label": "bank-details-verification-failed",
+            "label": "bank-details-verification-failed-processor",
             "url": "http://localhost:3000/processing/v18/backstop/view-bank-details?userType=processor&scenario=4",
             "delay": 500
         },
         {
             "label": "bank-details-no-radio-selected",
-            "url": "http://localhost:3000/processing/v18/backstop/verify-bank-details",
+            "url": "http://localhost:3000/processing/v18/backstop/verify-bank-details?error=bankDetailsVerificationIncomplete",
+            "delay": 500
+        },
+        {
+            "label": "bank-details-partial-match-note-incomplete-error",
+            "url": "http://localhost:3000/processing/v18/backstop/verify-bank-details?accessPayResult=partialMatch&error=partialMatchNoteIncomplete",
+            "delay": 500
+        },
+        {
+            "label": "bank-details-partial-match-note-incomplete-screenshotmissing-error",
+            "url": "http://localhost:3000/processing/v18/backstop/verify-bank-details?accessPayResult=partialMatch&error=partialMatchScreenshotMissing&partialMatchNoteIncomplete",
+            "delay": 500
+        },
+        {
+            "label": "bank-details-no-match-note-incomplete-screenshot-missing-error",
+            "url": "http://localhost:3000/processing/v18/backstop/verify-bank-details?accessPayResult=noMatch&error=noMatchScreenshotMissing&noMatchNoteIncomplete",
+            "delay": 500
+        },
+
+        {
+            "label": "bank-details-full-match-no-screenshot-error",
+            "url": "http://localhost:3000/processing/v18/backstop/verify-bank-details?accessPayResult=fullMatch&error=fullMatchScreenshotMissing",
+            "delay": 500
+        },
+        {
+            "label": "bank-details-partial-match-note-incomplete-screenshot-missing-error",
+            "url": "http://localhost:3000/processing/v18/backstop/verify-bank-details?accessPayResult=partialMatch&error=partialMatchScreenshotMissing",
             "delay": 500
         },
         {
             "label": "bank-details-verify-full-match",
-            "url": "http://localhost:3000/processing/v18/backstop/verify-bank-details?accessPayResult=fullMatch",
+            "url": "http://localhost:3000/processing/v18/backstop/verify-bank-details?accessPayResult=null&accessPayResult=fullMatch",
             "delay": 500
         },
         {
@@ -1459,7 +1485,79 @@
             "label": "bank-details-successful-banner-bank-details-no-match",
             "url": "http://localhost:3000/processing/v18/backstop/confirmed-bank-details?accessPayResult=noMatch&bankDetailsRejected=true&scenario=3",
             "delay": 500
+        },
+        {
+            "label": "org-view-main-org-notes",
+            "url": "http://localhost:3000/processing/v18/backstop/org-view-main?orgTab=org-notes",
+            "delay": 500
+        },
+        {
+            "label": "org-view-main-org-notes-no-notes",
+            "url": "http://localhost:3000/processing/v18/backstop/org-view-main?orgTab=org-notes&notes=none",
+            "delay": 500
+        },
+        {
+            "label": "org-view-main-org-notes-reply-error",
+            "url": "http://localhost:3000/processing/v18/backstop/org-view-main?orgTab=org-notes&error=noreply",
+            "delay": 500
+        },
+        {
+            "label": "org-view-main-single-claim",
+            "url": "http://localhost:3000/processing/v18/backstop/org-view-main?orgTab=singleClaim",
+            "delay": 500
+        },
+        {
+            "label": "org-view-main-single-claim-no-notes",
+            "url": "http://localhost:3000/processing/v18/backstop/org-view-main?orgTab=singleClaim&notes=none",
+            "delay": 500
+        },
+        {
+            "label": "org-view-main-single-claim-reply-error",
+            "url": "http://localhost:3000/processing/v18/backstop/org-view-main?orgTab=singleClaim&error=noreply",
+            "delay": 500
+        }, 
+        {
+            "label": "create-org-note",
+            "url": "http://localhost:3000/processing/v18/backstop/create-note?orgTab=org-notes",
+            "delay": 500
+        },
+        {
+            "label": "create-org-note-error-no-note",
+            "url": "http://localhost:3000/processing/v18/backstop/create-note?orgTab=org-notes&error=missing-note",
+            "delay": 500
+        },
+        {
+            "label": "create-org-note-error-no-category",
+            "url": "http://localhost:3000/processing/v18/backstop/create-note?orgTab=org-notes&error=missing-category",
+            "delay": 500
+        },
+                {
+            "label": "create-org-note-error-no-note-or-category",
+            "url": "http://localhost:3000/processing/v18/backstop/create-note?orgTab=org-notes&error=missing-note-and-missing-category",
+            "delay": 500
+        },
+        {
+            "label": "create-claim-note",
+            "url": "http://localhost:3000/processing/v18/backstop/create-note?orgTab=singleClaim",
+            "delay": 500
+        },
+        {
+            "label": "create-claim-note-error-no-note",
+            "url": "http://localhost:3000/processing/v18/backstop/create-note?orgTab=singleClaim&error=missing-note",
+            "delay": 500
+        },
+        {
+            "label": "create-claim-note-error-no-category",
+            "url": "http://localhost:3000/processing/v18/backstop/create-note?orgTab=singleClaim&error=missing-category",
+            "delay": 500
+        },
+                {
+            "label": "create-claim-note-error-no-note-or-category",
+            "url": "http://localhost:3000/processing/v18/backstop/create-note?orgTab=singleClaim&error=missing-note-and-missing-category",
+            "delay": 500
         }
+        
+       
     ],
     "paths": {
         "bitmaps_reference": "app/views/processing/v18/_backstop/screenshots",
